@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sreesaielectronics.co.in/sitemap.xml
